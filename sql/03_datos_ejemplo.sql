@@ -6,7 +6,7 @@
 -- historial de cada caso se rellena solo.
 -- =====================================================================
 USE mystery_case;
-GO
+
 DECLARE @e INT, @s INT;
 
 INSERT INTO INVESTIGADOR (nombre, apellidos, rango, especialidad, email, rol) VALUES
@@ -97,4 +97,4 @@ EXEC sp_cerrar_caso 7;
 
 -- Casos pendientes (esperan resultados de laboratorio o información externa)
 UPDATE CASO SET estado = N'PENDIENTE' WHERE id_caso IN (2, 6);
-GO
+
