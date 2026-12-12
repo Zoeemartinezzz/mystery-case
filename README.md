@@ -106,12 +106,3 @@ SQL Server no tiene triggers `BEFORE`: las validaciones usan triggers `AFTER` co
 - La elección de usuario no usa contraseña, como pide el enunciado.
 - No se registran evidencias, sospechosos ni declaraciones en casos resueltos; no se cierra un caso sin evidencias; no se borran evidencias de casos resueltos o con análisis.
 
-## Subir a GitHub
-
-```bash
-git init && git add . && git commit -m "Mystery Case: proyecto inicial"
-git branch -M main
-git remote add origin https://github.com/Zoeemartinezzz/mystery-case.git
-git push -u origin main
-```
-El fichero `.env` está en `.gitignore`: no subas tu contraseña.
